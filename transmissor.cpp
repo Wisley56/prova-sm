@@ -17,7 +17,7 @@ int main(int argc, char *argv[]) {
     int porta   = argc > 2 ? atoi(argv[2]) : 5004;
     int largura = argc > 3 ? atoi(argv[3]) : 640;
     int altura  = argc > 4 ? atoi(argv[4]) : 360;
-    int fps     = argc > 5 ? atoi(argv[5]) : 25;
+    int fps     = argc > 5 ? atoi(argv[5]) : 30;
     int kbps    = argc > 6 ? atoi(argv[6]) : 800;
 
     GstElement *pipeline = gst_pipeline_new("tx-video");
